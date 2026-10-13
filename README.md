@@ -1,8 +1,10 @@
 # goldie.scr
-Archive of the original Show Me Goldie screensaver
+Archive of the original **Show me Goldie** screensaver
 
 <img width="438" height="485" alt="goldie" src="https://github.com/user-attachments/assets/b0765b79-ca5c-4938-8e0b-5d09bfdc8e08" />
 
+> [!TIP]
+> Want to run Goldie on your modern PC - [Show me Goldie for Windows 10/11](MODERN.md)
 
 ## Identification
 
