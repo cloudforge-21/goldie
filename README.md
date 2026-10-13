@@ -6,6 +6,13 @@ Archive of the original **Show me Goldie** screensaver
 > [!TIP]
 > Want to run Goldie on your modern PC - [Show me Goldie for Windows 10/11](MODERN.md)
 
+<details>
+  <summary>Just Show me Goldie already!</summary>
+<img width="1024" height="770" alt="What Goldie does best... " src="https://github.com/user-attachments/assets/38d9f75e-74f2-48a4-986a-f8cf3bc7bada" />
+</details>
+
+
+
 ## Identification
 
 | Item | Finding |
@@ -45,21 +52,19 @@ Recovered assets:
 - `goldie.ico` and `icon.png`: the original 32 × 32, 4-bit icon, showing a colorful abstract figure on a transparent background.
 
 <details>
-  
+  <summary>Goldie Assets</summary>
 contact-sheet.png
-
+<br>
 <img width="512" height="762" alt="contact-sheet" src="https://github.com/user-attachments/assets/942cd42b-55ac-4955-8fc0-c018094e77d5" />
-
-  
+<br>
 extracted-sequence.gif
-
+<br>
 <img width="128" height="230" alt="extracted-sequence" src="https://github.com/user-attachments/assets/4a2406f6-5372-452a-8588-8cf915a3e16d" />
-
-
+<br>
 goldie.ico - icon.png
-
+<br>
 <img width="32" height="32" alt="icon" src="https://github.com/user-attachments/assets/f096a1fe-c5fa-4a9c-9a7d-82a88b498cab" />
-  
+<br>
 </details>
 
 
