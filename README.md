@@ -11,6 +11,9 @@ Archive of the original **Show me Goldie** screensaver
 <img width="1024" height="770" alt="What Goldie does best... " src="https://github.com/user-attachments/assets/38d9f75e-74f2-48a4-986a-f8cf3bc7bada" />
 </details>
 
+## Download
+You can download from the releases on the right or via this direct link  <br>
+https://github.com/cloudforge-21/goldie/releases/download/1.0/Goldie.scr
 
 
 ## Identification
